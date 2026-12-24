@@ -1,56 +1,106 @@
-<div style="margin:0 0 26px">
-<img src="screenshot_1.png" alt="" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px;margin:0 0 14px">
-<img src="screenshot_2.png" alt="" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px">
-</div>
-<div style="max-width:880px;margin:0 auto;padding:8px 4px 24px;color:#2b2b2b;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.65">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Odoo Checkout Address Fields</title>
+</head>
+<body>
+
+<div style="max-width:900px;margin:0 auto;padding:8px 4px 24px;color:#2b2b2b;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.65">
+
 <div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#017E84;font-weight:600">Odoo &#183; Website / eCommerce</div>
-<div style="font-size:38px;line-height:1.2;margin:10px 0 14px;font-weight:700">Checkout Address Fields</div>
-<div style="font-size:18px;color:#6b6b6b;margin:0 0 20px;max-width:660px">The checkout address form asks everyone the same six questions. A shop that sells to consumers does not need a company name, and a shop that delivers to offices lives without a second address line. Decide per website what the form asks, and the shop will hold you to it.</div>
 
-<div style="margin:0 0 4px"><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">website_sale only</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Per website</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">OPL-1</span></div>
+<h2 style="font-size:34px;line-height:1.2;margin:10px 0 10px;font-weight:700">Odoo Checkout Address Fields</h2>
 
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin:36px 0 8px">
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Hide what you never use</div><div style="font-size:13.5px;color:#6b6b6b">A field you hide is not rendered at all, on the billing form and on the shipping form alike. The value an old address already carries stays on the contact: the field stops being asked, not being kept.</div></div>
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Ask for what you do need</div><div style="font-size:13.5px;color:#6b6b6b">The second address line, the zip and the phone can be made mandatory. The asterisk is not the rule: the server refuses an address that leaves them empty, with a sentence that names the field.</div></div>
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Say it your way</div><div style="font-size:13.5px;color:#6b6b6b">"Apartment, suite, etc." is not what a shop selling to offices wants to say. Give any field the wording your customers use; leave it empty and the shop's own wording stays, in the site's language.</div></div>
-</div>
+<h3 style="font-size:18px;color:#555;margin:0 0 18px;font-weight:500;max-width:720px">Show, hide, require and rename the address fields of your Odoo checkout &#8212; per website, with a server-side check that holds the form to your rules.</h3>
 
-<div style="font-size:22px;font-weight:700;margin:52px 0 4px">The fields, and what each one may do</div>
-<div style="font-size:14px;color:#3f3f3f;margin-top:10px">The set is fixed: eight rows per website, edited in place under <em>Website &#8250; Configuration &#8250; Settings &#8250; Checkout Fields</em>. There is no row to add and no row to remove, because the form it describes is the shop's, not a list you build.</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:10px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:30%">Street</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;width:18%">always shown</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">An address without a street is not an address. It is listed so the row is there to see, and it cannot be hidden.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Street 2</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">hide, require</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The classic trim. Hide it on a consumer site, or make it mandatory on a site that delivers to offices and needs the floor.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">City</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">always shown</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The shop already requires it, and its own address checks read it. Setting a wording here still works.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Zip</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;width:18%">require</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Optional or mandatory by country in the shop's own rules; make it mandatory everywhere, or leave the country's rule alone.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Country</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">always shown</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">It decides the taxes, the states and the shippable methods. The form cannot work without it, so it cannot be hidden.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Phone</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">require</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The delivery driver's number. Make it mandatory where the shop leaves it optional, so a payable order cannot arrive without a way to call.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Company</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">hide</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Part of the optional B2B block, and only on a billing address. Hiding it removes it from that block; it cannot be made mandatory, because a delivery address never shows it.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">VAT</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">hide</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Same block, same rule. Its label follows the country ("VAT", "NIF", "P.IVA"); a wording of your own replaces it.</td></tr>
-</tbody></table>
+<p style="font-size:15px;color:#3d3d3d;margin:0 0 14px">Most shops ask every customer the same address questions, even when a field is never used or is always needed. This Odoo module gives each website its own rules for the eight checkout address fields: hide what you do not ask, make optional fields mandatory, and rename any label to the wording your customers use. The server enforces the required fields, so the rule does not depend on the browser.</p>
 
-<div style="font-size:22px;font-weight:700;margin:52px 0 4px">Where the rule is applied</div>
+<p style="margin:0 0 26px">
+<span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Odoo 19</span>
+<span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Community &amp; Enterprise</span>
+<span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">website_sale only</span>
+</p>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Key Features</h2>
+
 <div style="display:flex;flex-wrap:wrap;gap:0 28px;margin-top:6px">
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>The billing address form and the shipping address form of the checkout, which are the same form on two addresses</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>The address form of the customer portal, on the series where the portal has one of its own</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>The form the customer comes back to after saving an address without leaving the page: the rule is in the render, so the reload carries it</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>The server's answer to the form, so a hand-made post that skips the browser is refused with the same sentence</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Eight address fields per website:</strong> Street, Street 2, City, Zip, Country, Phone, Company and VAT. A fixed set of eight rows is created for every website on install and for every new website afterwards &#8212; nothing to add or delete.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Hide what you never ask for:</strong> Street 2, Company and VAT can be hidden. A hidden field is removed from the HTML on the billing form and the shipping form alike, not merely made invisible with CSS.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Require what you need:</strong> Street 2, Zip and Phone can be made mandatory on every checkout address. The field gets its required marker, and the server refuses an address that leaves it empty with a sentence that names the field.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Rename any label:</strong> give any of the eight fields your own translatable wording; leave it empty and the shop&#8217;s own label stays. Company and VAT follow the country&#8217;s label (for example VAT, NIF or P.IVA) until you replace it.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Safe restrictions:</strong> Street and Country cannot be hidden, City cannot be hidden, and Company and VAT cannot be made required. Trying to hide and require the same field is refused too &#8212; you get a clear message when saving the setting instead of an unusable checkout.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Values are not deleted:</strong> hiding a field does not clear data from existing contacts. An address that already carries a second line or a VAT number keeps it on the contact; the customer simply stops being asked for it.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Server-side enforcement:</strong> required fields are checked when the checkout address is submitted, so a hand-made request that skips the browser is refused with the same message. The same rule also covers the customer portal&#8217;s address page on Odoo 19 and later.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Checkout-only scope:</strong> contacts written in the back office, imported, or created through the API are not the website&#8217;s checkout and are not affected by the rules.</div>
+<div style="flex:1 1 400px;min-width:280px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span><strong>Per website:</strong> every website keeps its own eight rows, so a consumer shop and its B2B sibling can ask different questions of the same checkout. No JavaScript is added; the module depends on website_sale only.</div>
 </div>
 
-<div style="font-size:22px;font-weight:700;margin:48px 0 4px">The edges, stated plainly</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:10px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">A hidden field, an old address</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Nothing is cleared. An address that already carries a second line or a VAT number keeps it on the contact; the customer simply stops being asked, and the value stops being validated.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">A locked field</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Trying to hide Street or Country is refused with a sentence that says why, rather than producing a checkout that cannot be completed. The same goes for making a field hidden and required at once.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">A website with no rule</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The form is the shop's own: every field, the shop's wording, no extra marker. The module only speaks where it was given something to say.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">The backend</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">A contact written in the backend, imported, or created through the API is not the website's checkout. The rule is checked where the shop saves an address, not on every write of a partner.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Several websites</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Each website keeps its own eight rows. A consumer site and its B2B sibling can ask different questions of the same checkout.</td></tr>
-</tbody></table>
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">How It Works</h2>
+<ol style="font-size:14.5px;color:#3d3d3d;padding-left:22px;margin:8px 0">
+<li style="margin:0 0 8px"><strong>Install the module:</strong> eight rows are created for each existing website, and every website created later gets the same rows automatically.</li>
+<li style="margin:0 0 8px"><strong>Edit the rules</strong> in <em>Website &#8250; Configuration &#8250; Settings &#8250; Checkout Fields</em>: choose Shown or Hidden, tick Required where allowed, and enter a custom label for each field. The list is edited in place with no add or delete buttons.</li>
+<li style="margin:0 0 8px"><strong>Shoppers see the tailored checkout:</strong> hidden fields are not rendered, required labels lose their optional styling and inputs carry the required attribute, and the form&#8217;s required-fields list is updated so markers survive a country change.</li>
+<li style="margin:0 0 8px"><strong>The server checks the posted address:</strong> if a field you made mandatory is empty, the address is rejected with a message naming that field&#8217;s label.</li>
+<li style="margin:0 0 8px"><strong>Change it any time:</strong> update the rules per website; the address form is rendered from the module&#8217;s rules on every load.</li>
+</ol>
 
-<div style="font-size:22px;font-weight:700;margin:48px 0 4px">Technical details</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px"><tbody>
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Field Reference</h2>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:6px">
+<tbody>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:22%">Street</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;width:26%">Shown, cannot be hidden</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Label can be renamed; the address cannot be delivered without it.</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Street 2</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Hide, require, rename</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Hide it on a consumer shop, or require it and reword it as floor or building on a B2B shop.</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">City</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Shown, cannot be hidden; rename</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The shop always requires it and its address checks read it.</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Zip</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Require, rename</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Can be made mandatory everywhere, or left to the shop&#8217;s per-country rule.</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Country</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Shown, cannot be hidden; rename</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Drives taxes, states and available delivery methods.</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Phone</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Require, rename</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Make the delivery phone number mandatory where the shop leaves it optional.</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Company</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Hide, rename</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Part of the optional B2B block on the billing address; it cannot be made required.</td></tr>
+<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">VAT</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Hide, rename</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Same B2B block; the default label follows the country&#8217;s own VAT wording.</td></tr>
+</tbody>
+</table>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Screenshots</h2>
+
+<div style="margin:0 0 24px"><img src="screenshot_1.png" class="img img-fluid" alt="Checkout address form with Phone required and the second address line renamed and required" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"/><div style="font-size:13px;color:#6b6b6b;margin-top:8px">Every field shown, with Phone made required and the second address line reworded and required for a B2B shop.</div></div>
+<div style="margin:0 0 24px"><img src="screenshot_2.png" class="img img-fluid" alt="A shorter checkout address form with Phone and Street 2 hidden" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"/><div style="font-size:13px;color:#6b6b6b;margin-top:8px">Phone and Street 2 hidden &#8212; the checkout asks only for the fields this website needs.</div></div>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Frequently Asked Questions</h2>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">How do I hide address fields in the Odoo checkout?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">Open <em>Website &#8250; Configuration &#8250; Settings &#8250; Checkout Fields</em> and set Street 2, Company or VAT to Hidden. The field is removed from the billing and shipping address forms of that website and is no longer validated.</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Can I make the phone number required at checkout?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">Yes. Phone, Zip and Street 2 can be marked Required. The input gets the browser&#8217;s required marker, and the server refuses an address that leaves a required field empty with the message &#8220;&lt;Field&gt; is required by this website&#8217;s checkout settings.&#8221;</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Why can&#8217;t I hide Street or Country?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">The shop cannot build a deliverable or invoiceable address without them, and its own checks read Street, City, Zip and Country. The module refuses the change when you save the setting and explains why, instead of producing a checkout that cannot be completed.</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Does hiding a field delete existing customer data?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">No. An address that already carries a second line or a VAT number keeps it on the contact. Hiding only stops the checkout from asking for and validating that field.</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Does the same rule apply to the customer portal address page?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">Yes. On Odoo 19 and later the customer portal has its own address form, and it uses the same template and controller as the checkout, so hidden, required and renamed fields behave the same there. In the back office, imports and API writes are not affected.</p>
+
+<h3 style="font-size:16px;font-weight:600;margin:18px 0 4px">Can each website have different checkout rules?</h3>
+<p style="font-size:14px;color:#3d3d3d;margin:0 0 8px">Yes. Each website keeps its own eight rows, so you can run a short consumer checkout and a longer B2B checkout on two websites from the same database.</p>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Technical Details</h2>
+<table style="width:100%;border-collapse:collapse;font-size:14px">
+<tbody>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Depends on</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">website_sale</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">License</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">OPL-1</td></tr>
 <tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Configure</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Website &#8250; Configuration &#8250; Settings &#8250; Checkout Fields</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Install</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Apps &#8594; Update Apps List &#8594; search &#8220;Checkout Address Fields&#8221; &#8594; Install</td></tr>
-</tbody></table>
-<div style="border-top:1px solid #e7e3e5;margin-top:44px;padding-top:14px;font-size:12.5px;color:#8a8189">bs_checkout_fields &#183; ModForge</div>
+</tbody>
+</table>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Supported Editions</h2>
+<p style="font-size:14.5px;color:#3d3d3d;margin:0 0 8px">Community &amp; Enterprise &nbsp;|&nbsp; Odoo 19</p>
+
+<h2 style="font-size:22px;font-weight:700;margin:40px 0 8px">Support</h2>
+<p style="font-size:14px;color:#3d3d3d;margin:0">Questions about setup or a feature? Contact us through the Support button on this page.</p>
+
+<div style="border-top:1px solid #e7e3e5;margin-top:36px;padding-top:14px;font-size:12.5px;color:#8a8189">bs_checkout_fields &#183; ModForge</div>
 </div>
+
+</body>
+</html>
